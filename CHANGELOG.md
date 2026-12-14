@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.0](https://github.com/bahamoth/tone-fix/compare/v1.5.0...v1.6.0) (2026-12-14)
+
+
+### Features
+
+* ban metaphorical titles (두 얼굴) and unsupported emphasis words (매우 중요하다) with detection ([4c4fe3e](https://github.com/bahamoth/tone-fix/commit/4c4fe3ef314918caa5feb7fc0d43defc4347ea6d))
+
 ## [1.5.0](https://github.com/bahamoth/tone-fix/compare/v1.4.1...v1.5.0) (2026-11-23)
 
 
